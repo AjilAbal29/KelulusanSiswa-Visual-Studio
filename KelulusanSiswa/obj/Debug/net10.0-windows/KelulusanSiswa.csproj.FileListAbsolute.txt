@@ -1,0 +1,16 @@
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\bin\Debug\net10.0-windows\KelulusanSiswa.exe
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\bin\Debug\net10.0-windows\KelulusanSiswa.deps.json
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\bin\Debug\net10.0-windows\KelulusanSiswa.runtimeconfig.json
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\bin\Debug\net10.0-windows\KelulusanSiswa.dll
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\bin\Debug\net10.0-windows\KelulusanSiswa.pdb
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.Form1.resources
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.AssemblyInfoInputs.cache
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.AssemblyInfo.cs
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.dll
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\refint\KelulusanSiswa.dll
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.pdb
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\KelulusanSiswa.genruntimeconfig.cache
+C:\Users\LOQ\source\repos\KelulusanSiswa\KelulusanSiswa\obj\Debug\net10.0-windows\ref\KelulusanSiswa.dll
